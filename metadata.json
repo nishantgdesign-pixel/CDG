@@ -1,0 +1,5 @@
+{
+  "name": "California Dental Group Redesign",
+  "description": "A premium, fully responsive redesign of the California Dental Group website using React, TypeScript, and Tailwind CSS. Features include location finding, service details, and patient resources.",
+  "requestFramePermissions": []
+}
